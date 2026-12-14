@@ -1,4 +1,4 @@
-# # Laboratory Activity 7: ESP32 Bluetooth Low Energy (BLE) Master–Slave System
+# # Laboratory Activity 7: Master-Slave BLE Communication (ESP32)
 
 ## Objective
 Configure one ESP32 board as a **BLE Master (Client)** and two ESP32 boards as **BLE Slaves (Servers)** to broadcast real-time `"ON"` and `"OFF"` LED control commands over Bluetooth Low Energy using a debounced push button.
