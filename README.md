@@ -10,9 +10,9 @@ Configure one ESP32 board as a **BLE Master (Client)** and two ESP32 boards as *
 
 | Member | Assigned Role | Board Model | BLE MAC Address | GPIO Assignment |
 | :--- | :--- | :--- | :--- | :--- |
-| **[Justine]** | **Master (BLE Client)** | ESP32D | — | `GPIO 18` (Push Button → `GND`, `INPUT_PULLUP`) |
-| **[Kyle]** | **Slave 1 (BLE Server)** | ESP32 DevKitV1 | `E4:65:B8:59:A8:26` | `GPIO 2` (LED + `220Ω` Resistor → `GND`) |
-| **[Soco]** | **Slave 2 (BLE Server)** | ESP32-S3 Super Mini | `68:EE:8F:DD:EF:99` | `GPIO 13` (LED + `220Ω` Resistor → `GND`) |
+| **Justine** | **Master (BLE Client)** | ESP32D | — | `GPIO 18` (Push Button → `GND`, `INPUT_PULLUP`) |
+| **Kyle** | **Slave 1 (BLE Server)** | ESP32 DevKitV1 | `E4:65:B8:59:A8:26` | `GPIO 2` (LED + `220Ω` Resistor → `GND`) |
+| **Soco** | **Slave 2 (BLE Server)** | ESP32-S3 Super Mini | `68:EE:8F:DD:EF:99` | `GPIO 13` (LED + `220Ω` Resistor → `GND`) |
 
 ---
 
